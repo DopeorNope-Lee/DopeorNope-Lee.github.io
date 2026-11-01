@@ -40,6 +40,9 @@ sections:
         **Generative AI & LLM Optimizations** — Hyundai Motor Company (offline) · *Sep 2025*\
         Generative AI trends, LLM optimization, and efficient deployment in corporate environments.
 
+        **Leveraging AI Agents** — Kocom (offline) · *Aug 2025*\
+        Practical use of AI agents in the workplace.
+
         **Generative AI Fundamentals** — Kocom (offline) · *Jul 2025*\
         Generative AI principles, prompt engineering, and industry use cases.
 
