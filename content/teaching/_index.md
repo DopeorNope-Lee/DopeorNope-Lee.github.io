@@ -19,7 +19,7 @@ sections:
         **Local LLM Optimization** — FastCampus (offline) · *Oct 2026*\
         Optimizing LLMs for efficient local deployment and inference.
 
-        **Advanced Course: Multimodal LLMs & Quantization** — Samsung Electronics (offline) · *2026*\
+        **Advanced Course: Multimodal LLMs & Quantization** — Samsung Electronics (offline) · *2026 – Oct 2026*\
         Multimodal LLMs, model compression, and efficient deployment.
 
         **Generative AI & LLM Training** — Hyundai Mobis, Samsung SDS (offline) · *2026 – Nov 2026*\
