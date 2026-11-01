@@ -28,6 +28,9 @@ sections:
         **LLM-based AI Agents** — Financial Security Institute (online) · *2026 – Present*\
         LLM-based AI agents for financial-sector professionals.
 
+        **AI Agents & AX (AI Transformation)** — HL Mando (offline) · *Aug 2026*\
+        Applying AI agents in the workplace and driving AI transformation.
+
         **Signature: Large Language Model (LLM) Development** — FastCampus (online) · *Oct 2025 – Mar 2026*\
         Full lifecycle of foundation LLMs (pre-training, SFT, DPO); reasoning model architectures and optimization for 1B+ models; data engineering, tokenization and GPU utilization; RLHF/GRPO, test-time scaling, PTQ/QAT with multi-GPU distributed training.
 
