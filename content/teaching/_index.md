@@ -64,6 +64,9 @@ sections:
         **GPU Optimization for Fine-Tuning LLM Models** — FastCampus (online) · *Oct 2024 – Jan 2025*\
         Efficient LLM training with GPU optimization and real-world strategies.
 
+        **LLM Special Lectures** — ICT Innovation Square (Seoul Metropolitan Area), with goorm · *Oct 2024 – Dec 2024*\
+        LLM lectures in the Digital New Technology Training Program.
+
         **AI Data Engineering Advanced Course** — LG U+ (offline) · *Oct 2024 – Nov 2024*\
         LLMs and quantization with hands-on fine-tuning and quantization sessions.
 
