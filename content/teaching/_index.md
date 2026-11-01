@@ -13,6 +13,9 @@ sections:
       title: '🎓 Lectures'
       subtitle: ''
       text: |-
+        **LLMs & AI Agents** — Upstage, Samsung Multicampus · *Twice a year, ongoing*\
+        Recurring lectures on LLMs and LLM-based AI agents.
+
         **Hybrid Agentic Coding with Claude Code & Open-Weight LLMs** — FastCampus (online) · *Oct 2026*\
         Hybrid workflows routing tasks between Claude Code and open-weight models (DeepSeek, Qwen, GLM) via OpenRouter; LLM fundamentals, agents, workflows and multi-agent systems with a capstone project; task-specific model selection and cost optimization.
 
