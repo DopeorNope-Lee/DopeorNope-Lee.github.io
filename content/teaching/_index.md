@@ -37,7 +37,7 @@ sections:
         **Generative AI Fundamentals** — Kocom (offline) · *Jul 2025*\
         Generative AI principles, prompt engineering, and industry use cases.
 
-        **Master Class: Building Custom LLMs (5-Week Intensive)** — FastCampus (offline) · *Jun 2025 – Present*\
+        **Master Class: Building Custom LLMs (5-Week Intensive)** — FastCampus (offline) · *Jun 2025 – 2026*\
         5-week bootcamp on end-to-end custom LLM development — fine-tuning, evaluation and deployment of domain-specific models — mentoring professionals from top tech companies across multiple cohorts (2025 – 2026).
 
         **Generative AI & Business Innovation** — Hyundai HDS (offline) · *Jun 2025*\
