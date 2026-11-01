@@ -13,13 +13,16 @@ sections:
       title: '🎓 Lectures'
       subtitle: ''
       text: |-
-        **Hybrid Agentic Coding with Claude Code & Open-Weight LLMs** — FastCampus (online) · *Oct 2026 – Present*\
+        **Hybrid Agentic Coding with Claude Code & Open-Weight LLMs** — FastCampus (online) · *Oct 2026*\
         Hybrid workflows routing tasks between Claude Code and open-weight models (DeepSeek, Qwen, GLM) via OpenRouter; LLM fundamentals, agents, workflows and multi-agent systems with a capstone project; task-specific model selection and cost optimization.
 
-        **Advanced Course: Multimodal LLMs & Quantization** — Samsung Electronics (offline) · *2026 – Present*\
+        **Local LLM Optimization** — FastCampus (offline) · *Oct 2026*\
+        Optimizing LLMs for efficient local deployment and inference.
+
+        **Advanced Course: Multimodal LLMs & Quantization** — Samsung Electronics (offline) · *2026*\
         Multimodal LLMs, model compression, and efficient deployment.
 
-        **Generative AI & LLM Training** — Hyundai Mobis, Samsung SDS (offline) · *2026 – Present*\
+        **Generative AI & LLM Training** — Hyundai Mobis, Samsung SDS (offline) · *2026 – Nov 2026*\
         Corporate lectures on LLMs and generative AI for industry professionals.
 
         **LLM-based AI Agents** — Financial Security Institute (online) · *2026 – Present*\
