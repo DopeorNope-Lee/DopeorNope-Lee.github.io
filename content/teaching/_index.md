@@ -52,6 +52,9 @@ sections:
         **Master Class: Building Custom LLMs (5-Week Intensive)** — FastCampus (offline) · *Jun 2025 – 2026*\
         5-week bootcamp on end-to-end custom LLM development — fine-tuning, evaluation and deployment of domain-specific models — mentoring professionals from top tech companies across multiple cohorts (2025 – 2026).
 
+        **Developer AI Level-up Program** — Hyundai HDS (offline) · *Jun 2025*\
+        LLM lectures for software developers.
+
         **Generative AI & Business Innovation** — Hyundai HDS (offline) · *Jun 2025*\
         Generative AI for insurance and finance; AI tools for business process improvement.
 
