@@ -13,7 +13,7 @@ sections:
       title: '🎓 Lectures'
       subtitle: ''
       text: |-
-        **LLMs & AI Agents** — Upstage, Samsung Multicampus · *Twice a year, ongoing*\
+        **LLMs & AI Agents** — Upstage, Samsung Multicampus · *2024 – Present · twice a year*\
         Recurring lectures on LLMs and LLM-based AI agents.
 
         **Hybrid Agentic Coding with Claude Code & Open-Weight LLMs** — FastCampus (online) · *Oct 2026*\
