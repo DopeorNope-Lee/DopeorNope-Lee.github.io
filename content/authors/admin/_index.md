@@ -34,7 +34,7 @@ profiles:
     url: https://www.linkedin.com/in/seungyoo-lee-62b098281/
   - icon: academicons/google-scholar
     url: https://scholar.google.com/citations?user=miOovMsAAAAJ
-  - icon: custom/huggingface
+  - icon: custom/huggingface-mono
     url: https://huggingface.co/DopeorNope
   - icon: brands/github
     url: https://github.com/DopeorNope-Lee
