@@ -39,8 +39,8 @@ profiles:
     url: https://huggingface.co/DopeorNope
   - icon: brands/github
     url: https://github.com/DopeorNope-Lee
-  - icon: brands/instagram
-    url: https://www.instagram.com/do_pe_or_no_pe/
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=miOovMsAAAAJ
   - icon: academicons/orcid
     url: https://orcid.org/0000-0002-3100-0332
 
