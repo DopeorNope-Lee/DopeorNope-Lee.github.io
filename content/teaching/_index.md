@@ -13,8 +13,15 @@ sections:
       title: '🎓 Lectures'
       subtitle: ''
       text: |-
+        ### Ongoing
+
         **LLMs & AI Agents** — Upstage, Samsung Multicampus · *2024 – Present · twice a year*\
         Recurring lectures on LLMs and LLM-based AI agents.
+
+        **LLM-based AI Agents** — Financial Security Institute (online) · *2026 – Present*\
+        LLM-based AI agents for financial-sector professionals.
+
+        ### 2026
 
         **Hybrid Agentic Coding with Claude Code & Open-Weight LLMs** — FastCampus (online) · *Oct 2026*\
         Hybrid workflows routing tasks between Claude Code and open-weight models (DeepSeek, Qwen, GLM) via OpenRouter; LLM fundamentals, agents, workflows and multi-agent systems with a capstone project; task-specific model selection and cost optimization.
@@ -22,17 +29,16 @@ sections:
         **Local LLM Optimization** — FastCampus (offline) · *Oct 2026*\
         Optimizing LLMs for efficient local deployment and inference.
 
-        **Advanced Course: Multimodal LLMs & Quantization** — Samsung Electronics (offline) · *2026 – Oct 2026*\
-        Multimodal LLMs, model compression, and efficient deployment.
+        **AI Agents & AX (AI Transformation)** — HL Mando (offline) · *Aug 2026*\
+        Applying AI agents in the workplace and driving AI transformation.
 
         **Generative AI & LLM Training** — Hyundai Mobis, Samsung SDS (offline) · *2026 – Nov 2026*\
         Corporate lectures on LLMs and generative AI for industry professionals.
 
-        **LLM-based AI Agents** — Financial Security Institute (online) · *2026 – Present*\
-        LLM-based AI agents for financial-sector professionals.
+        **Advanced Course: Multimodal LLMs & Quantization** — Samsung Electronics (offline) · *2026 – Oct 2026*\
+        Multimodal LLMs, model compression, and efficient deployment.
 
-        **AI Agents & AX (AI Transformation)** — HL Mando (offline) · *Aug 2026*\
-        Applying AI agents in the workplace and driving AI transformation.
+        ### 2025
 
         **AI Agents (Job Training Program)** — Hyundai Mobis (offline) · *Dec 2025 – Jan 2026*\
         Practical use of AI agents for industry professionals.
@@ -63,6 +69,8 @@ sections:
 
         **Developing High-Performance AI Models with Open-Source LLMs** — FastCampus (online) · *Mar 2025*\
         Reasoning mechanisms behind OpenAI o1, DeepSeek-R1 and Kimi k1.5; inference-time (test-time scaling, CoT, budget forcing) and training-time (RLHF, GRPO, DPO, RFT) methods; training reasoning models under limited compute.
+
+        ### 2024
 
         **GPU Optimization for Fine-Tuning LLM Models** — FastCampus (online) · *Oct 2024 – Jan 2025*\
         Efficient LLM training with GPU optimization and real-world strategies.
