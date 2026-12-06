@@ -35,7 +35,9 @@ body { font-family: var(--sans); -webkit-font-smoothing: antialiased; }
 .about-avatar { width: 11rem; height: 11rem; object-fit: cover; border-radius: 50%;
   box-shadow: 0 0 0 4px #fff, 0 0 0 5px rgb(var(--line)), 0 10px 30px -12px rgba(0,0,0,.25); }
 .dark .about-avatar { box-shadow: 0 0 0 4px rgb(17 24 39), 0 0 0 5px rgb(var(--line)); }
-.about-icons { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: 1.25rem; padding: 0; list-style: none; }
+.about-icons { display: flex; flex-wrap: nowrap; justify-content: center; gap: .75rem; margin-top: 1.25rem; padding: 0; list-style: none; }
+.about-icons li { flex: none; }
+.about-icons svg { display: block; height: 1.25rem; width: auto; max-width: 1.5rem; }
 .about-icons a { color: rgb(var(--muted)); transition: color .15s, transform .15s; display: inline-block; }
 .about-icons a:hover { color: rgb(var(--color-primary-600)); transform: translateY(-1px); }
 .about-text { flex: 1 1 auto; max-width: none; font-size: 1.03rem; line-height: 1.8; color: rgb(var(--text)); }
