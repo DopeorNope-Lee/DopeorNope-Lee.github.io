@@ -38,6 +38,8 @@ profiles:
     url: https://huggingface.co/DopeorNope
   - icon: brands/github
     url: https://github.com/DopeorNope-Lee
+  - icon: custom/x-mono
+    url: https://x.com/dopeornope_lee
 
 interests:
   - Synthetic Data Generation
